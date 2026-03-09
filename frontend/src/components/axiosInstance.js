@@ -14,7 +14,7 @@ axiosInstance.interceptors.response.use(
     if (error.response.status == 400) {
       localStorage.clear();
       console.log("UNAUTHORIZED");
-      toast.error("Log in to use SB Stocks Application");
+      toast.error("Please log in to continue using MarketPro");
       window.location.href = "/";
     }
     return Promise.reject(error);

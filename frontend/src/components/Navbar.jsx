@@ -16,7 +16,7 @@ const Navbar = () => {
 
         {!usertype ? 
             <>
-                <h3 >SB Stocks</h3>
+                <h3>MarketPro</h3>
 
                 <div className="nav-options" >
 
@@ -34,7 +34,7 @@ const Navbar = () => {
         {usertype === 'customer' ? 
         
         <>
-            <h3 >SB Stocks</h3>
+            <h3>MarketPro</h3>
 
             <div className="nav-options" >
 
@@ -49,7 +49,7 @@ const Navbar = () => {
             :  usertype === 'admin' ?
 
                     <>
-                        <h3 >SB Stocks (Admin)</h3>
+                        <h3>MarketPro (Admin)</h3>
                         <div className="nav-options" >
 
                             <p onClick={()=>navigate('/admin')}>Home</p>

@@ -5,7 +5,7 @@
     position: fixed;
     top: 0vh;
     z-index: 10;
-    background-color: rgb(19, 100, 165) !important;
+    background-color: var(--primary-bg) !important;
     display: flex;
     justify-content: space-between;
     align-items: center;
